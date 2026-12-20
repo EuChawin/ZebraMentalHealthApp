@@ -1,4 +1,9 @@
-# Zebra - Mental Health & Emotional Wellbeing App
+# Zebra — Mental Health & Emotional Wellbeing App
+
+[![Live Demo](https://img.shields.io/badge/Live-zebra--mental--health--app.vercel.app-3B5BDB?style=flat-square&logo=vercel&logoColor=white)](https://zebra-mental-health-app.vercel.app)
+[![Case Study](https://img.shields.io/badge/Case_Study-Portfolio-1A1917?style=flat-square)](https://euchawin.vercel.app/projects/zebra)
+[![Award](https://img.shields.io/badge/Award-2nd%20Place%20ODOS%20Aalto-F59E0B?style=flat-square)](https://euchawin.vercel.app/projects/zebra)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](./LICENSE)
 
 ![Zebra Cover](docs/screenshots/03_dashboard.png)
 
